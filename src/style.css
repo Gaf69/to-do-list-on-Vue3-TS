@@ -1,0 +1,40 @@
+@import 'tailwindcss';
+
+body {
+  background-color: #f5e9da;
+  min-height: 100vh;
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  background: #f5e9da;
+}
+::-webkit-scrollbar-thumb {
+  background: #8b5c2b;
+  border-radius: 8px;
+}
+
+input, button {
+  transition: all 0.2s;
+}
+
+/* Коричневые и бежевые цвета для Tailwind */
+.text-brown {
+  color: #8b5c2b;
+}
+.bg-beige {
+  background-color: #f5e9da;
+}
+.bg-brown {
+  background-color: #8b5c2b;
+}
+.bg-dark-brown {
+  background-color: #6c4320;
+}
+.border-brown {
+  border-color: #8b5c2b;
+}
+.text-beige {
+  color: #f5e9da;
+}
